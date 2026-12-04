@@ -9,7 +9,7 @@ This index separates current case studies, source implementations, and earlier e
 | Project | Evidence available |
 | --- | --- |
 | [ENS portfolio](https://github.com/Reactance0083/ens-portfolio-showcase) | Public sites, research/resources, architecture, prototype verification scope. |
-| [ORA operations](https://github.com/Reactance0083/ora-workflow-case-study) | Business workflow, implementation history, integration boundaries, acceptance approach. |
+| [ORA Equipment Sourcing](https://oraequipmentsourcing.com/) | A tool for comparing used machines against a buyer’s requirements. |
 
 ## AI integration references
 

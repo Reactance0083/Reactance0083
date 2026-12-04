@@ -11,7 +11,7 @@ I am pursuing opportunities in **AI workflow automation, blockchain technology, 
 | Project | Problem and contribution | Current status |
 | --- | --- | --- |
 | **[Strategic ENS digital identity portfolio](https://github.com/Reactance0083/ens-portfolio-showcase)** | ENS names and educational websites covering product passports, asset records, organizational identity, and agent permissions. | Educational portfolio. |
-| **[ORA operations workflows](https://github.com/Reactance0083/ora-workflow-case-study)** | Translate industrial-equipment requirements into structured sourcing, qualification, follow-up, and operational tracking. | Implemented workflow components and website; commercial validation ongoing. |
+| **[ORA Equipment Sourcing](https://oraequipmentsourcing.com/)** | At ORA Solutions, I built a tool that helps me compare used CNC and fabrication equipment against a buyer’s specifications, budget, and delivery window. | Equipment sourcing showroom available. |
 | **[Slack to Notion](https://github.com/Reactance0083/pydantic-ai-slack-notion-automation)** | Classify incoming messages and prepare structured knowledge records through a signed-webhook integration. | Prototype with offline regression checks; live integration still needs verification. |
 | **[GitHub issue triage](https://github.com/Reactance0083/pydantic-ai-github-issue-triage)** | Turn issue reports into structured classification and Linear handoffs. | Prototype with offline regression checks; live integration still needs verification. |
 
